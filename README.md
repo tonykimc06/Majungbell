@@ -14,6 +14,10 @@
 
 [서울대학교 농업생명과학대학 모집 공고](https://cals.snu.ac.kr/board/programs?bbsidx=12870&bm=v&page=1)
 
+## 프로젝트 파일
+
+- [활동 자료](materials/)　[수상기록.md](materials/%EC%88%98%EC%83%81%EA%B8%B0%EB%A1%9D.md)
+
 ---
 
 [김지후 · 전체 프로젝트](https://github.com/tonykimc06)
